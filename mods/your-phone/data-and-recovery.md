@@ -8,7 +8,8 @@
 
 | Location | Contents | After a restart |
 | --- | --- | --- |
-| Player's Minecraft instance | Gallery, wallpaper, settings, saved places, music, tones and separate web browser profiles | Completed saves remain on that PC. Web services can expire a session. |
+| Player's Minecraft instance | Gallery, wallpaper, settings, saved places, music, tones, local skin and separate web browser profiles | Completed saves remain on that PC. Web services can expire a session. |
+| Player memory without the companion (1.0.130 test build) | A phone view of Minecraft whispers, up to 50 messages each for 64 players | Cleared on disconnect, losing the phone or restarting it. Minecraft and server logs are separate. |
 | `plugins/WolfPhone/phone.db` on Paper | UUIDs, current player names, phone numbers, profile pictures, contacts, blocks, privacy settings, conversations, invitations, membership, mute and read state | The player reconnects with their UUID and a server phone to access the same mailbox. |
 | Same SQLite database | Message text, authors, timestamps, fixed pins, sent photos, clips, voice notes, previews, Feed posts, replies, likes and reports | Committed history can be read again, including messages sent while the recipient was offline. |
 | Server memory | Current sessions, typing, pending transfers, calls and live sharing | Temporary state ends. Reconnect, call again or start a fresh share. |
@@ -17,6 +18,8 @@
 Saving a place doesn't publish it. Sending a **fixed pin** stores a copy in the conversation. A **live pin** goes to the eligible online members at the start, for 15 minutes, 1 hour or 8 hours. The server does not add a trail of live coordinates to the mailbox. Stopping, disconnecting or restarting ends the share. Recipients can still remember coordinates they saw.
 
 The Paper plugin doesn't receive browser cookies, web logins, the unshared Gallery, local music or the Snapchat camera feed. Web services run through the player's browser and receive what the player sends to them. A **voice note** is stored like an attachment; the plugin doesn't write voice call audio to `phone.db`.
+
+**Without the companion**, the 1.0.130 test build sends whispers through the Minecraft server as normal `/msg` commands. They can appear in game chat and logs. There is no phone database for these conversations. **Wear locally** saves an outfit on the player's PC. A shared selfie can show that outfit even though other players still see the account skin in the world.
 
 ## How delivery works
 
@@ -51,10 +54,11 @@ In CurseForge, open the profile's folder. Close Minecraft and its sign-in window
 | `screenshots/WolfPhone/` | Saved `.png` photos and `.wclip` clips |
 | `wolfphone/pins/` | Named places. The lookup key depends on the single-player world path or multiplayer address. Moving a world or using a different address may show a different list. |
 | `wolfphone/wallpaper.png`, `wolfphone/style.properties` | Wallpaper, theme and tone selections |
+| `wolfphone/skins/` | The outfit for each Minecraft profile on this PC (1.0.130). Use **Restore** in Skins to remove yours. |
 | `wolfphone/music/`, `wolfphone/ringtones/` | Your local OGG tracks and WAV sounds |
 | `config/wolfphone-client.properties`, `wolfphone/browser-choice.txt` | Phone settings and preferred browser |
 
-Keep `wolfphone/browser-profile/` (Edge) and `wolfphone/profile-chrome.exe/` (a Chrome **folder**) private. Leave these out of shared packs and support uploads. Sign in again on a new PC. Single-player inventory belongs to the Minecraft world save, so back up the world as well.
+Keep `wolfphone/browser-profile/` (Edge), `wolfphone/profile-chrome.exe/` (a Chrome **folder**) and the separate `wolfphone/guest-live/` browser cache private. Leave these out of shared packs and support uploads. Sign in again on a new PC. Single-player inventory belongs to the Minecraft world save, so back up the world as well.
 
 If an app freezes while the game responds, use **Reload** or `/yourphone restart`. The command ends calls and unsent captures and preserves saved logins. After a full client crash, relaunch the same profile, rejoin and check Gallery and the chat before trying again. A capture still being written may be incomplete. Back up the folder first and move a damaged new file aside rather than deleting the whole Gallery.
 

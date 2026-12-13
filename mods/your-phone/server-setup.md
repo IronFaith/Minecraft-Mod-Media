@@ -10,7 +10,7 @@
 
 | Destination | Minecraft 26.2 build | Purpose |
 | --- | --- | --- |
-| Player's Windows profile → `mods/` | `YourPhone-Client-1.0.129.jar` and Fabric API for 26.2 | Live screen and apps. Use Java 25 and Fabric Loader 0.19.3 or newer. |
+| Player's Windows profile → `mods/` | One Your Phone client (1.0.129 or the 1.0.130 test build) and Fabric API for 26.2 | Live screen and apps. Use Java 25 and Fabric Loader 0.19.3 or newer. |
 | Paper 26.2 server → `plugins/` | `YourPhone-Paper-1.0.3.jar` | Gives phones and manages the mailbox. Paper provides SQLite. |
 | Server resource pack | Matching `assets/wolfphone/` phone assets | Static model for players without the mod. The Fabric client includes its own phone assets. |
 | Optional voice | Simple Voice Chat Bukkit plugin on Paper and compatible Fabric mod on both clients | In-game calls only. The tested bridge uses API 2.6.27. |
@@ -41,13 +41,15 @@ Replace `Alex` with the **exact name of one online player**. The command takes a
 
 ## Local apps without Paper
 
-The Fabric client recognizes the item model. On a vanilla-compatible Java 26.2 server, an operator who wants **only local apps** can issue the same item used in single-player. For example, in game:
+The Fabric client recognizes the item model. On a vanilla-compatible Java 26.2 server or a world opened to LAN, the host or an operator with command access can issue the same item used in single-player. Replace `Alex` with the online player's username:
 
 ```mcfunction
 /give Alex minecraft:paper[minecraft:item_model='wolfphone:iphone',minecraft:item_name='Your Phone',minecraft:max_stack_size=1] 1
 ```
 
-This provides a handset for a player with the client. It does **not** register a server phone or enable social features. For a full Paper phone use `/iphone give Alex` instead: the companion verifies its own item marker in the inventory. `/yourphone give` is for single-player with commands enabled.
+This gives a player with the client a working handset. **In the 1.0.130 test build**, Messages lists online players and uses Minecraft's `/msg` command. Try a whisper each way and check normal game chat. The recipient can reply from chat without a mod. Hidden players, chat settings, command permissions or plugins that replace vanilla whispers can affect this. There is no offline delivery in this mode.
+
+For a server number, saved conversations, attachments, Feed, calls and live pins, use `/iphone give Alex` on Paper instead: the companion verifies its own item marker in the inventory. `/yourphone give` is for single-player with commands enabled.
 
 ## Voice calls
 
