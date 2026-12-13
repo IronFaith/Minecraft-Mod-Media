@@ -1,8 +1,8 @@
-# WolfPhone showcase images
+# Your Phone · earlier media
 
-Public screenshots and branding used by the WolfPhone CurseForge project page.
+[Current Your Phone guide](../your-phone/) · [Paper setup](../your-phone/server-setup.md) · [Storage and recovery](../your-phone/data-and-recovery.md) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/wolf-phone)
 
-![WolfPhone title](images/wolfphone-title.png)
+These images and the video show an earlier design. Their original URLs remain available for existing links.
 
 The direct image URLs use this base:
 
