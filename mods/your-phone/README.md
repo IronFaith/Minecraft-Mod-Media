@@ -10,7 +10,7 @@
 
 | <img src="images/your-phone-client.png" alt="Blue CLIENT icon" width="96" height="96"> | <img src="images/your-phone-server.png" alt="Orange SERVER icon" width="96" height="96"> |
 | --- | --- |
-| **[CLIENT · Your Phone](https://www.curseforge.com/minecraft/mc-mods/wolf-phone)** | **[SERVER · Your Phone - Server Companion](server-setup.md)** |
+| **[CLIENT · Your Phone](https://www.curseforge.com/minecraft/mc-mods/wolf-phone)** | **[SERVER · Your Phone - Server Companion](https://www.curseforge.com/minecraft/bukkit-plugins/your-phone-server-companion)** |
 | Put `YourPhone-Client-1.0.130.jar` and [Fabric API](https://www.curseforge.com/minecraft/mc-mods/fabric-api) in the player's `mods/` folder. | Put `YourPhone-Paper-1.0.3.jar` in the Paper server's `plugins/` folder once. |
 | Use the map, camera, skins, music and web apps, even in single-player. | Add phone numbers, saved chats, offline delivery, Feed and live pins. |
 
@@ -18,7 +18,7 @@
 
 - **Single-player:** Enable commands and run `/yourphone give`.
 - **LAN or multiplayer without the companion:** Ask the host or an operator to [give you a compatible item](server-setup.md#local-apps-without-paper). In client 1.0.130, Messages can send Minecraft whispers.
-- **With the Paper companion:** An operator runs `/iphone give Alex` while Alex is online. Use the phone issued by the server to access your mailbox.
+- **With the Paper companion:** After [setting up the server](server-setup.md), an operator runs `/iphone give Alex` while Alex is online. Use the phone issued by the server to access your mailbox.
 - **For voice calls:** Install [Simple Voice Chat](https://www.curseforge.com/minecraft/mc-mods/simple-voice-chat) on Paper and on each caller's client, then open a DM or group and tap **Call**. Voice notes work without it.
 
 **Versions:** Minecraft Java 26.2, Java 25, Fabric on Windows and optional Paper plugin **1.0.3**. The same companion works with clients **1.0.129** and **1.0.130**. Features marked **1.0.130** require the newer alpha. Submitted files appear for download after approval and release.

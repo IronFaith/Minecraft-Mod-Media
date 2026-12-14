@@ -1,6 +1,6 @@
 # Your Phone · Server setup
 
-[Player guide](README.md) · [Data and recovery](data-and-recovery.md) · [Mod integrations](integrations.md) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/wolf-phone)
+[Player guide](README.md) · [Data and recovery](data-and-recovery.md) · [Mod integrations](integrations.md) · [Fabric client](https://www.curseforge.com/minecraft/mc-mods/wolf-phone) · [Paper companion](https://www.curseforge.com/minecraft/bukkit-plugins/your-phone-server-companion)
 
 **Install the orange SERVER companion once on Paper. Each phone user still needs the blue CLIENT mod.** Other players can join without it. The companion adds phone numbers, contacts, DMs, groups, offline delivery, Feed, voice notes, shared places, live tracking and optional voice calls.
 
@@ -15,7 +15,7 @@
 | Server resource pack | Matching `assets/wolfphone/` phone assets | Static model for players without the mod. The Fabric client includes its own phone assets. |
 | Optional voice | Simple Voice Chat Bukkit plugin on Paper and compatible Fabric mod on both clients | In-game calls only. The tested bridge uses API 2.6.27. |
 
-The [CurseForge client files](https://www.curseforge.com/minecraft/mc-mods/wolf-phone/files) are for players. Look for **Your Phone - Server Companion** under **Bukkit Plugins** for the Paper file once released. If you only have the client, you can still [give out a local-apps phone](#local-apps-without-paper).
+The [client files](https://www.curseforge.com/minecraft/mc-mods/wolf-phone/files) are for players. The [Server Companion](https://www.curseforge.com/minecraft/bukkit-plugins/your-phone-server-companion) has its own **Bukkit Plugins** listing. CurseForge shows a new project after approval and its files after release. If you only have the client, you can still [give out a local-apps phone](#local-apps-without-paper).
 
 ## Install or upgrade
 
