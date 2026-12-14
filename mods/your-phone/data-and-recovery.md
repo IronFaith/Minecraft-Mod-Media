@@ -9,7 +9,7 @@
 | Location | Contents | After a restart |
 | --- | --- | --- |
 | Player's Minecraft instance | Gallery, wallpaper, settings, saved places, music, tones, local skin and separate web browser profiles | Completed saves remain on that PC. Web services can expire a session. |
-| Player memory without the companion (1.0.130 test build) | A phone view of Minecraft whispers, up to 50 messages each for 64 players | Cleared on disconnect, losing the phone or restarting it. Minecraft and server logs are separate. |
+| Player memory without the companion (client 1.0.130) | A phone view of Minecraft whispers, up to 50 messages each for 64 players | Cleared on disconnect, losing the phone or restarting it. Minecraft and server logs are separate. |
 | `plugins/WolfPhone/phone.db` on Paper | UUIDs, current player names, phone numbers, profile pictures, contacts, blocks, privacy settings, conversations, invitations, membership, mute and read state | The player reconnects with their UUID and a server phone to access the same mailbox. |
 | Same SQLite database | Message text, authors, timestamps, fixed pins, sent photos, clips, voice notes, previews, Feed posts, replies, likes and reports | Committed history can be read again, including messages sent while the recipient was offline. |
 | Server memory | Current sessions, typing, pending transfers, calls and live sharing | Temporary state ends. Reconnect, call again or start a fresh share. |
@@ -19,7 +19,7 @@ Saving a place doesn't publish it. Sending a **fixed pin** stores a copy in the 
 
 The Paper plugin doesn't receive browser cookies, web logins, the unshared Gallery, local music or the Snapchat camera feed. Web services run through the player's browser and receive what the player sends to them. A **voice note** is stored like an attachment; the plugin doesn't write voice call audio to `phone.db`.
 
-**Without the companion**, the 1.0.130 test build sends whispers through the Minecraft server as normal `/msg` commands. They can appear in game chat and logs. There is no phone database for these conversations. **Wear locally** saves an outfit on the player's PC. A shared selfie can show that outfit even though other players still see the account skin in the world.
+**Without the companion**, client 1.0.130 sends whispers through the Minecraft server as normal `/msg` commands. They can appear in game chat and logs. There is no phone database for these conversations. **Wear locally** saves an outfit on the player's PC. A shared selfie can show that outfit even though other players still see the account skin in the world.
 
 ## How delivery works
 

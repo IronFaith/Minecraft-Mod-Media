@@ -4,18 +4,24 @@
 
 ![A phone for your hotbar. The Midnight home screen above pixel mountains.](images/your-phone-hotbar.png)
 
-**Playing solo? Install the Fabric client and Fabric API.** You can check your skin, take photos, play music, save places and open web apps without a Paper server.
-
 ## Which file do I need?
 
-| Where you play | What to install | How to get the phone |
-| --- | --- | --- |
-| Single-player | Your Phone client + Fabric API in the player's `mods` folder | Enable commands and run `/yourphone give`. |
-| LAN or multiplayer without Paper | The same client + Fabric API. Client 1.0.130 adds Minecraft whispers in Messages. | The host or an operator can [provide a compatible item](server-setup.md#local-apps-without-paper). The client cannot grant one on a remote server. |
-| Multiplayer with a saved mailbox, Feed and live pins | Same client for each phone user, plus the [Paper companion](server-setup.md) once on the server | An operator runs `/iphone give Alex` while Alex is online. |
-| In-game voice calls | The social setup above, plus [Simple Voice Chat](https://www.curseforge.com/minecraft/mc-mods/simple-voice-chat) on Paper and on each caller's client | Open a DM or group and tap **Call**. Voice notes work without Simple Voice Chat. |
+**Every player who wants to use the phone needs the blue CLIENT mod**, even on a server with the orange SERVER companion. Other players can still join.
 
-**Versions:** Minecraft Java 26.2, Java 25, Fabric client **1.0.129** on Windows and optional Paper plugin **1.0.3**. Features marked **1.0.130** are in the test build. Check CurseForge Files for availability.
+| <img src="images/your-phone-client.png" alt="Blue CLIENT icon" width="96" height="96"> | <img src="images/your-phone-server.png" alt="Orange SERVER icon" width="96" height="96"> |
+| --- | --- |
+| **[CLIENT · Your Phone](https://www.curseforge.com/minecraft/mc-mods/wolf-phone)** | **[SERVER · Your Phone - Server Companion](server-setup.md)** |
+| Put `YourPhone-Client-1.0.130.jar` and [Fabric API](https://www.curseforge.com/minecraft/mc-mods/fabric-api) in the player's `mods/` folder. | Put `YourPhone-Paper-1.0.3.jar` in the Paper server's `plugins/` folder once. |
+| Use the map, camera, skins, music and web apps, even in single-player. | Add phone numbers, saved chats, offline delivery, Feed and live pins. |
+
+## How do I get a phone?
+
+- **Single-player:** Enable commands and run `/yourphone give`.
+- **LAN or multiplayer without the companion:** Ask the host or an operator to [give you a compatible item](server-setup.md#local-apps-without-paper). In client 1.0.130, Messages can send Minecraft whispers.
+- **With the Paper companion:** An operator runs `/iphone give Alex` while Alex is online. Use the phone issued by the server to access your mailbox.
+- **For voice calls:** Install [Simple Voice Chat](https://www.curseforge.com/minecraft/mc-mods/simple-voice-chat) on Paper and on each caller's client, then open a DM or group and tap **Call**. Voice notes work without it.
+
+**Versions:** Minecraft Java 26.2, Java 25, Fabric on Windows and optional Paper plugin **1.0.3**. The same companion works with clients **1.0.129** and **1.0.130**. Features marked **1.0.130** require the newer alpha. Submitted files appear for download after approval and release.
 
 In CurseForge, select a **26.2 · Fabric** profile. Check [Files](https://www.curseforge.com/minecraft/mc-mods/wolf-phone/files) for the published client versions. Use Fabric Loader 0.19.3 or newer and Fabric API for 26.2. If installing manually, keep one `YourPhone-Client-*.jar` in that profile's `mods` folder. Replace any earlier phone client. A server plugin belongs in the server's `plugins` folder, never in the player's profile.
 

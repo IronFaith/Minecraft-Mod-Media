@@ -2,7 +2,7 @@
 
 [Player guide](README.md) · [Data and recovery](data-and-recovery.md) · [Mod integrations](integrations.md) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/wolf-phone)
 
-**Install the Paper companion if you want to issue official phones and run a shared mailbox.** It adds phone numbers, contacts, DMs, groups, offline delivery, Feed, voice notes, shared places, live tracking and optional voice calls. Players still need the Fabric client to operate the phone. Other players can join without it.
+**Install the orange SERVER companion once on Paper. Each phone user still needs the blue CLIENT mod.** Other players can join without it. The companion adds phone numbers, contacts, DMs, groups, offline delivery, Feed, voice notes, shared places, live tracking and optional voice calls.
 
 ![A group conversation, a community post and a voice call invitation.](images/your-phone-friends.png)
 
@@ -10,12 +10,12 @@
 
 | Destination | Minecraft 26.2 build | Purpose |
 | --- | --- | --- |
-| Player's Windows profile → `mods/` | One Your Phone client (1.0.129 or the 1.0.130 test build) and Fabric API for 26.2 | Live screen and apps. Use Java 25 and Fabric Loader 0.19.3 or newer. |
-| Paper 26.2 server → `plugins/` | `YourPhone-Paper-1.0.3.jar` | Gives phones and manages the mailbox. Paper provides SQLite. |
+| CLIENT · Player's Windows profile → `mods/` | `YourPhone-Client-1.0.130.jar` or `YourPhone-Client-1.0.129.jar`, plus Fabric API for 26.2 | Install only one client. Use Java 25 and Fabric Loader 0.19.3 or newer. |
+| SERVER · Paper 26.2 → `plugins/` | `YourPhone-Paper-1.0.3.jar` | Gives phones and manages the mailbox. Paper provides SQLite. |
 | Server resource pack | Matching `assets/wolfphone/` phone assets | Static model for players without the mod. The Fabric client includes its own phone assets. |
 | Optional voice | Simple Voice Chat Bukkit plugin on Paper and compatible Fabric mod on both clients | In-game calls only. The tested bridge uses API 2.6.27. |
 
-The [CurseForge mod files](https://www.curseforge.com/minecraft/mc-mods/wolf-phone/files) are for players. Installing a client profile does **not** install anything on your host. The Paper companion is a separate distribution. There is no public Paper 1.0.3 download linked here yet. If you only have the client, you can still [give out a local-apps phone](#local-apps-without-paper).
+The [CurseForge client files](https://www.curseforge.com/minecraft/mc-mods/wolf-phone/files) are for players. Look for **Your Phone - Server Companion** under **Bukkit Plugins** for the Paper file once released. If you only have the client, you can still [give out a local-apps phone](#local-apps-without-paper).
 
 ## Install or upgrade
 
@@ -47,7 +47,7 @@ The Fabric client recognizes the item model. On a vanilla-compatible Java 26.2 s
 /give Alex minecraft:paper[minecraft:item_model='wolfphone:iphone',minecraft:item_name='Your Phone',minecraft:max_stack_size=1] 1
 ```
 
-This gives a player with the client a working handset. **In the 1.0.130 test build**, Messages lists online players and uses Minecraft's `/msg` command. Try a whisper each way and check normal game chat. The recipient can reply from chat without a mod. Hidden players, chat settings, command permissions or plugins that replace vanilla whispers can affect this. There is no offline delivery in this mode.
+This gives a player with the client a working handset. **In client 1.0.130**, Messages lists online players and uses Minecraft's `/msg` command. Try a whisper each way and check normal game chat. The recipient can reply from chat without a mod. Hidden players, chat settings, command permissions or plugins that replace vanilla whispers can affect this. There is no offline delivery in this mode.
 
 For a server number, saved conversations, attachments, Feed, calls and live pins, use `/iphone give Alex` on Paper instead: the companion verifies its own item marker in the inventory. `/yourphone give` is for single-player with commands enabled.
 
